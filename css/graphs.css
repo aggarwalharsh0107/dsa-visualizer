@@ -1,0 +1,101 @@
+.graph-stage-wrap {
+  flex: 1;
+  min-height: 360px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.graph-svg {
+  width: 100%;
+  min-height: 340px;
+  flex: 1;
+  display: block;
+  cursor: pointer;
+}
+
+.graph-edge line {
+  stroke: var(--border-strong);
+  stroke-width: 2.5;
+  transition: stroke 0.2s ease, stroke-width 0.2s ease;
+}
+
+.graph-edge.is-considering line {
+  stroke: var(--compare);
+  stroke-width: 3.5;
+}
+
+.graph-edge.is-selected line {
+  stroke: var(--sorted);
+  stroke-width: 4;
+}
+
+.graph-edge.is-rejected line {
+  stroke: var(--swap);
+  stroke-dasharray: 5 5;
+  opacity: 0.55;
+}
+
+.graph-weight-bg {
+  fill: var(--bg-elevated);
+  stroke: var(--border);
+  stroke-width: 1;
+}
+
+.graph-weight-text {
+  fill: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+
+.graph-node circle {
+  fill: var(--surface);
+  stroke: var(--accent-2);
+  stroke-width: 2.5;
+  transition: fill 0.2s ease, stroke 0.2s ease;
+}
+
+.graph-node text {
+  fill: var(--text);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+
+.graph-node.is-active circle {
+  fill: var(--compare);
+  stroke: var(--compare);
+}
+
+.graph-node.is-active text {
+  fill: #0f172a;
+}
+
+.graph-node.is-visited circle {
+  fill: var(--visited-soft);
+  stroke: var(--visited);
+}
+
+.graph-node.is-final circle {
+  fill: var(--sorted);
+  stroke: var(--sorted);
+}
+
+.graph-node.is-final text {
+  fill: #06211e;
+}
+
+.graph-node.is-selected circle {
+  stroke: var(--accent);
+  stroke-width: 3.5;
+}
