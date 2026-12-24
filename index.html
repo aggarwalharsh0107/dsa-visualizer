@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Data Structures & Algorithms Visualizer featuring Sorting, Pathfinding, Binary Search Trees, and Graph Algorithms.">
+  <meta name="theme-color" content="#090b10">
+  <title>DSA Visualizer — Interactive Algorithm Studio</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090b10'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%235eead4' stroke-width='2.5' stroke-opacity='0.6'/%3E%3Crect x='14' y='34' width='8' height='16' rx='2' fill='%2338bdf8'/%3E%3Crect x='28' y='20' width='8' height='30' rx='2' fill='%235eead4'/%3E%3Crect x='42' y='28' width='8' height='22' rx='2' fill='%23fbbf24'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/controls.css">
+  <link rel="stylesheet" href="css/sorting.css">
+  <link rel="stylesheet" href="css/pathfinding.css">
+  <link rel="stylesheet" href="css/trees.css">
+  <link rel="stylesheet" href="css/graphs.css">
+  <link rel="stylesheet" href="css/panels.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">&lt;/&gt;</span>
+        <span>DSA Visualizer</span>
+      </div>
+
+      <nav class="module-tabs" aria-label="Algorithm modules">
+        <button type="button" class="tab-btn active" data-module="sorting">Sorting</button>
+        <button type="button" class="tab-btn" data-module="pathfinding">Pathfinding</button>
+        <button type="button" class="tab-btn" data-module="trees">BST Trees</button>
+        <button type="button" class="tab-btn" data-module="graphs">Graphs</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-icon" id="themeToggle" aria-label="Toggle color theme" title="Toggle light/dark theme">☀</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="stage-column">
+        <div class="toolbar-card" id="moduleToolbar" aria-label="Module controls"></div>
+
+        <div class="stage-card">
+          <div class="stage-header">
+            <h1 class="stage-title" id="stageTitle">Sorting Algorithms</h1>
+            <span class="stage-status" id="stageStatus" role="status" aria-live="polite">Ready</span>
+          </div>
+
+          <div id="stageContainer" class="sorting-stage"></div>
+
+          <div class="legend-row" id="legendRow"></div>
+
+          <div class="playback-bar">
+            <button type="button" class="btn btn-primary" id="playPauseBtn">Play</button>
+            <button type="button" class="btn" id="stepBackBtn" title="Step back (Left Arrow)">◀ Step</button>
+            <button type="button" class="btn" id="stepFwdBtn" title="Step forward (Right Arrow)">Step ▶</button>
+            <button type="button" class="btn" id="resetBtn" title="Reset (R)">Reset</button>
+
+            <div class="control-group">
+              <label class="control-label" for="speedRange">Speed</label>
+              <input class="control-range" id="speedRange" type="range" min="1" max="100" value="70">
+              <span class="range-value" id="speedValue">70</span>
+            </div>
+
+            <div class="progress-track" aria-label="Playback progress">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side-column">
+        <div class="panel-card">
+          <p class="panel-heading">Live Metrics</p>
+          <div class="metrics-grid" id="metricsGrid"></div>
+        </div>
+
+        <div class="panel-card">
+          <p class="panel-heading">Algorithm Details</p>
+          <h2 class="panel-title" id="algoName">Bubble Sort</h2>
+          <p class="panel-desc" id="algoDesc"></p>
+          <table class="complexity-table">
+            <tbody id="complexityBody"></tbody>
+          </table>
+        </div>
+
+        <div class="panel-card">
+          <p class="panel-heading">Pseudocode</p>
+          <pre class="pseudocode-box" id="pseudocodeBox"></pre>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="app-footer">
+      <span>Built with vanilla HTML, CSS &amp; ES Modules — zero dependencies.</span>
+      <span>
+        Shortcuts: <span class="kbd">Space</span> Play/Pause ·
+        <span class="kbd">←</span>/<span class="kbd">→</span> Step ·
+        <span class="kbd">R</span> Reset
+      </span>
+    </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
