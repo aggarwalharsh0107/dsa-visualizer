@@ -11,6 +11,7 @@ export function createPathfindingView({ stageEl, onMetrics, onStatus, onLine, on
   let drawMode = "wall"; // "wall" | "weight"
   let pointerMode = null; // "draw" | "erase" | "start" | "end"
   let cellEls = new Map();
+  let pointerUpBound = false;
 
   function buildGridDOM() {
     stageEl.innerHTML = "";
@@ -38,10 +39,12 @@ export function createPathfindingView({ stageEl, onMetrics, onStatus, onLine, on
       }
     }
 
-    const endDrag = () => {
-      pointerMode = null;
-    };
-    window.addEventListener("pointerup", endDrag);
+    if (!pointerUpBound) {
+      window.addEventListener("pointerup", () => {
+        pointerMode = null;
+      });
+      pointerUpBound = true;
+    }
 
     wrap.appendChild(grid);
     stageEl.appendChild(wrap);
