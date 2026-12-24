@@ -1,0 +1,86 @@
+:root {
+  /* Surfaces (dark default) */
+  --bg: #090b10;
+  --bg-elevated: #0f131b;
+  --surface: #141923;
+  --surface-hover: #1a2130;
+  --surface-subtle: rgba(255, 255, 255, 0.035);
+
+  /* Borders */
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.17);
+
+  /* Text */
+  --text: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #8b98ae;
+
+  /* Brand & Semantic */
+  --accent: #5eead4;
+  --accent-strong: #2dd4bf;
+  --accent-soft: rgba(94, 234, 212, 0.14);
+  --accent-2: #38bdf8;
+  --compare: #fbbf24;
+  --compare-soft: rgba(251, 191, 36, 0.18);
+  --swap: #f43f5e;
+  --swap-soft: rgba(244, 63, 94, 0.2);
+  --sorted: #34d399;
+  --sorted-soft: rgba(52, 211, 153, 0.2);
+  --pivot: #a78bfa;
+  --visited: #38bdf8;
+  --visited-soft: rgba(56, 189, 248, 0.24);
+  --frontier: #818cf8;
+  --path: #fbbf24;
+  --wall: #293244;
+  --weight: #7c3aed;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Shape & Motion */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.65);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 64px;
+}
+
+[data-theme="light"] {
+  --bg: #f4f6fa;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-hover: #f1f5f9;
+  --surface-subtle: rgba(15, 23, 42, 0.04);
+
+  --border: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.2);
+
+  --text: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --accent: #0d9488;
+  --accent-strong: #0f766e;
+  --accent-soft: rgba(13, 148, 136, 0.12);
+  --accent-2: #0284c7;
+  --compare: #d97706;
+  --compare-soft: rgba(217, 119, 6, 0.16);
+  --swap: #e11d48;
+  --swap-soft: rgba(225, 29, 72, 0.16);
+  --sorted: #059669;
+  --sorted-soft: rgba(5, 150, 105, 0.16);
+  --pivot: #7c3aed;
+  --visited: #0284c7;
+  --visited-soft: rgba(2, 132, 199, 0.2);
+  --frontier: #4f46e5;
+  --path: #d97706;
+  --wall: #334155;
+  --weight: #7c3aed;
+
+  --shadow: 0 18px 40px -22px rgba(15, 23, 42, 0.25);
+}
