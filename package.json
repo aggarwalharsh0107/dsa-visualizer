@@ -1,0 +1,12 @@
+{
+  "name": "dsa-visualizer",
+  "version": "1.0.0",
+  "description": "Interactive Data Structures & Algorithms Visualizer built with vanilla HTML, CSS, and ES Modules.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node --check js/main.js && node --check js/state.js && node --check js/info.js && node --check js/sorting/algorithms.js && node --check js/sorting/view.js && node --check js/pathfinding/algorithms.js && node --check js/pathfinding/view.js && node --check js/trees/bst.js && node --check js/trees/view.js && node --check js/graphs/algorithms.js && node --check js/graphs/view.js"
+  },
+  "license": "MIT",
+  "author": "Harsh Aggarwal"
+}
