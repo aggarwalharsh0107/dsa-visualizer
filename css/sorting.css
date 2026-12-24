@@ -1,0 +1,51 @@
+.sorting-stage {
+  flex: 1;
+  min-height: 360px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  padding: 20px 14px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+}
+
+.sort-bar {
+  position: relative;
+  flex: 1;
+  min-width: 3px;
+  border-radius: 5px 5px 2px 2px;
+  background: linear-gradient(180deg, var(--accent-2), color-mix(in srgb, var(--accent) 70%, #0f172a));
+  transition: height 0.08s ease, background 0.1s ease, transform 0.1s ease;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.sort-bar-label {
+  margin-top: -20px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.sort-bar.is-comparing {
+  background: var(--compare);
+  box-shadow: 0 0 12px var(--compare-soft);
+}
+
+.sort-bar.is-swapping {
+  background: var(--swap);
+  box-shadow: 0 0 14px var(--swap-soft);
+  transform: scaleY(1.02);
+}
+
+.sort-bar.is-pivot {
+  background: var(--pivot);
+}
+
+.sort-bar.is-sorted {
+  background: var(--sorted);
+}
